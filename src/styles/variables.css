@@ -1,0 +1,29 @@
+:root {
+  /* Colors */
+  --black: #0a0a0a;
+  --charcoal: #141414;
+  --graphite: #1e1e1e;
+  --line-dark: rgba(255, 255, 255, 0.12);
+  --cream: #f1ece2;
+  --offwhite: #f8f6f1;
+  --line-light: rgba(10, 10, 10, 0.14);
+  --grey: #a8a8a3;
+  --grey-dark: #6d6d68;
+  --accent: #b8a88a; /* muted sand */
+  --danger: #c0564b;
+
+  /* Typography */
+  --font-display: "Anton", "Impact", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Layout */
+  --container: 1360px;
+  --gutter: clamp(1rem, 4vw, 3rem);
+  --section-space: clamp(4rem, 10vw, 8rem);
+  --header-h: 72px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --fast: 0.25s;
+  --slow: 0.8s;
+}

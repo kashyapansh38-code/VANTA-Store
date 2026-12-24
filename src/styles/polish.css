@@ -1,0 +1,112 @@
+/* ============ Page loader ============ */
+.page-loader {
+  display: grid;
+  place-items: center;
+  min-height: 60vh;
+}
+
+.page-loader span {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  letter-spacing: 0.4em;
+  animation: pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 1; }
+}
+
+/* ============ Account ============ */
+.acct {
+  padding-block: 3rem 5rem;
+}
+
+.acct__title {
+  margin-block: 1rem;
+  font-size: clamp(3rem, 11vw, 9rem);
+}
+
+.acct__text {
+  max-width: 54ch;
+  margin-bottom: 2.5rem;
+  color: var(--grey);
+}
+
+.acct__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.acct__card {
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  border: 1px solid var(--line-dark);
+  background: var(--charcoal);
+  transition: border-color var(--fast) var(--ease);
+}
+
+.acct__card:hover {
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.acct__card h2 {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.acct__card p {
+  color: var(--grey);
+}
+
+.acct__card .link-arrow {
+  justify-self: start;
+  margin-top: 0.5rem;
+}
+
+.acct__reset {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border: 1px dashed var(--line-dark);
+}
+
+.acct__reset h2 {
+  margin-bottom: 0.25rem;
+  font-size: 1rem;
+}
+
+.acct__reset p {
+  font-size: 0.85rem;
+  color: var(--grey);
+}
+
+.btn--danger {
+  background: var(--danger);
+  border-color: var(--danger);
+  color: var(--offwhite);
+}
+
+.btn--danger:hover {
+  background: transparent;
+  color: #ff8a7a;
+}
+
+@media (max-width: 800px) {
+  .acct__grid { grid-template-columns: 1fr; }
+}
+
+/* Hide the heart on very small phones (it's in the mobile menu instead) */
+@media (max-width: 480px) {
+  .navbar__right .icon-btn--wish { display: none; }
+}
